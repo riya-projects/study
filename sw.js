@@ -1,6 +1,6 @@
 /* Offline copy. A new build has a new version, which replaces the old copy. */
 const PREFIX = 'ristudy-v2:' + encodeURIComponent(self.registration.scope) + ':';
-const V = PREFIX + 'ef2f7c225410';
+const V = PREFIX + '43ac3a1f90a6';
 const FILES = ['./', 'index.html', 'data.js', 'manifest.webmanifest', 'icon-180.png'];
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(V).then(c => c.addAll(FILES))); });
 self.addEventListener('activate', e => e.waitUntil(

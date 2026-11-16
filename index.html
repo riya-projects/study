@@ -813,7 +813,7 @@ a{color:var(--accent)}
         var it = itemsById[id];
         if (!it || seen[id] || (a.per[id] >= 1 && (a.unsure || []).indexOf(id) < 0)) return;
         seen[id] = true;
-        cards.push({ id: 'M:' + id, front: it.stem, back: C.answerText(it) + '\n\n' + (it.rule || it.why), src: 'From a miss' });
+        cards.push({ id: 'M:' + id, front: it.cardFront || it.stem, back: C.answerText(it) + '\n\n' + (it.rule || it.why), src: 'From a miss' });
       });
     });
     return cards;
